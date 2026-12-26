@@ -22,6 +22,12 @@ Every cue is `kind,raise,hit,fade` in seconds. `hit` is the frame of the impact 
 
 Add it to a video with `-Video in.mp4 -VideoOut out.mp4` (needs ffmpeg). `-Steps "2.4,2.6"` adds footsteps, `-Typing "1.2,3.4"` adds keyboard clicks. The same settings always give the same sound. Runs in Windows PowerShell 5.1.
 
+If Windows says that running scripts is disabled, start it like this:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File sound.ps1 -Out sound.wav -Seconds 3 -Cues "strike,0.3,1,2.4"
+```
+
 ## The set
 
 Start here: [character-starter](https://github.com/Flindar/character-starter), a simple viking and a plague doctor, one command to a finished video
